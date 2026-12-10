@@ -1,1 +1,10 @@
-# FNF-BoinkEngineBuilds
+# FNF Boink Engine Builds
+boink engine is a fork of psych engine 1.0.4 that has really cool quality of life stuff!
+- modded menu's
+- chart editor qol
+- more optimized for lower end devices
+
+more things will be planned for the future.
+
+> [!NOTE]
+> this repository is simply just for builds you can download. source code stuff is in google drive.
