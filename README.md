@@ -1,5 +1,5 @@
 # FNF Boink Engine Builds
-boink engine is a fork of psych engine 1.0.4 that has really cool quality of life stuff!
+boink engine is a remaster of my old engine Vani Psych and its a fork of psych engine 1.0.4 that has really cool quality of life stuff!
 - modded menu's
 - chart editor qol
 - more optimized for lower end devices
